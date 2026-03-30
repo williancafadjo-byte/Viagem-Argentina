@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>BuenosAires</title>
+    <link rel="stylesheet" href="buenoAires.css">
+</head>
+<body>
+    <header>
+        <h1>Bem vinda A Buenos Aires!</h1>
+    </header>
+    <main class="container">
+        <div class="button-container">
+            <div class="menu">
+                <button onclick="passagemVoo('menuBuenos')" class="button">Chegada e saida</button>
+                <ul class="dropdown">
+                    <li>Chegada: 15 de Abril - 10:10 AM - Jorge Newbery (AEP)</li>
+                    <li>Saida: 20 de Abril - 09:00 AM - AEP</li>
+                </ul>
+            </div>
+            <div class="menu">
+                <button onclick="hospedagemBuenosAires('menuHospedagem')" class="button">Hospedagem</button>
+                <ul class="dropdown">
+                    <li>Check in: após as 3-PM</li>
+                    <li>Check out: Até as 11-AM</li>
+                </ul>
+            </div>
+            <div class="menu">
+                <button onclick="passeiosBuenosAires('menuPasseios')" class="button">Passeios</button>
+                <ul class="dropdown">
+                    <li><a href="https://maps.app.goo.gl/mmU9ZoSVz5R3rmj2A">🍽️Restaurante Aramburu</a></li>
+                    <li><a href="https://maps.app.goo.gl/aoGB21tQa6hAq3qu6">🍽️Bar Blest Recoleta</a></li>
+                    <li><a href="https://maps.app.goo.gl/6F9SCiFTnZCTC6Mb8">🍽️Pizzaria Radiante</a></li>
+                    <li><a href="https://maps.app.goo.gl/12TzufmP8VUBTV12A">🍽️Cafeteria Planta Baja</a></li>
+                    <li><a href="https://maps.app.goo.gl/cXvpX29a6nGTwmkj8">🍽️Petiscaria Vermuteo</a></li>
+                    <li><a href="https://maps.app.goo.gl/xxkJGCp7oZx1XPgj9">🍽️Sorveteria Chungo</a></li>
+                    <li><a href="https://maps.app.goo.gl/r7b4A9uZBvguK7dr6">🍽️Restaurante El Burladero</a></li>
+                </ul>
+            </div>
+        </div>
+        <button onclick="voltarPaginaPrincipal()" class="button voltar">⬅️ Voltar para página principal</button>
+    </main>
+    <script src="buenoAires.js"></script>
+</body>
+</html>

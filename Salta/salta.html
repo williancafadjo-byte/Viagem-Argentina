@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Salta</title>
+    <link rel="stylesheet" href="salta.css">
+</head>
+<body>
+    <header>
+        <h1>Bem vinda a Salta!</h1>
+    </header>
+    <main class="container">
+        <div class="button-container">
+            <div class="menu">
+                <button onclick="passagemVoo('menuSalta')" class="button">Chegada e saida</button>
+                <ul class="dropdown">
+                    <li>Chegada: 12 de Abril - 12:30 - Aeroporto Inter Salta Martín Miguel de Güemes (SLA)</li>
+                    <li>Saida: 15 de Abril - 08:05 AM - SLA - AR 1489/EYEB</li>
+                </ul>
+            </div>
+            <div class="menu">
+                <button onclick="hospedagemSalta('menuHospedagem')" class="button">Hospedagem</button>
+                <ul class="dropdown">
+                    <li>Check in: após as 11-AM</li>
+                    <li>Check out: Até as 10-AM</li>
+                </ul>
+            </div>
+            <div class="menu">
+                <button onclick="passeiosSalta('menuPasseios')" class="button">Passeios</button>
+                <ul class="dropdown">
+                    <li><a href="https://maps.app.goo.gl/wcxrAqmHD4njn2688">📍 Rua Caseros</a></li>
+                    <li><a href="https://maps.app.goo.gl/kmkKEQXbaHw2FWAb8">⛪ Catedral de Salta</a></li>
+                    <li><a href="https://maps.app.goo.gl/vFogASuKFReXY7SC6">🏛️ Museu de Arqueologia de Alta Montanha</a></li>
+                    <li><a href="https://maps.app.goo.gl/M8U9iC9ppy5c4x1i9">📜 History Museum of the North</a></li>
+                    <li><a href="https://maps.app.goo.gl/4zch6iGHdA2XndWC6">🚠 Teleférico San Bernardo</a></li>
+                    <li><a href="https://maps.app.goo.gl/mzRcsvLncL1qt2dd7">🍽️ Adobe Cocina Regional</a></li>
+                    <li><a href="http://wa.me/5493875951111">🚌 Parada Norte Turismo 13/04</a></li>
+                    <li><a href="http://wa.me/5493875951111">🚌 Parada Norte Turismo 14/04</a></li>
+                </ul>
+            </div>
+        </div>
+        <button onclick="voltarPaginaPrincipal()" class="button voltar">⬅️ Voltar para página principal</button>
+    </main>
+    <script src="salta.js"></script>
+</body>
+</html> 

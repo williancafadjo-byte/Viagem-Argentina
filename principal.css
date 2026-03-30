@@ -1,0 +1,103 @@
+* {
+  box-sizing: border-box;
+}
+
+html, body {
+  margin: 0;
+  padding: 5;
+  min-height: 100%;
+}
+
+body {
+  font-family: 'Segoe UI', sans-serif;
+  color: #000000;
+  background-image: url('https://static.vecteezy.com/ti/vetor-gratis/p1/15451711-bandeira-da-argentina-bandeira-do-3d-vetor.jpg');
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  min-height: 100vh;
+  padding: 2rem;
+  text-align: center;
+}
+
+body::before {
+  content: '';
+  position: fixed;
+  inset: 0;
+  background: rgba(0, 0, 0, 0.35);
+  z-index: -1;
+}
+/* Main heading - Styles the "Quem está assistindo?" text */
+h1 {
+    text-align: center; /* Centers the heading text horizontally */
+    font-size: 3rem; /* Sets a large font size for prominence */
+    margin-bottom: 5rem; /* Adds space below the heading to separate it from the profiles */
+    font-weight: 500; /* Uses a light font weight for a sleek, modern look */
+}
+
+/* Profiles navigation - Layout for the container holding the profile cards */
+.profiles {
+    display: flex; /* Uses flexbox to arrange profile cards in a row */
+    justify-content: center; /* Centers the profile cards horizontally */
+    gap: 6rem; /* Adds space between each profile card */
+    flex-wrap: wrap; /* Allows profiles to wrap to the next line on smaller screens */
+}
+
+/* Individual profile cards - Styles for each clickable profile link */
+.profile {
+    text-decoration: none; /* Removes underline from the profile links */
+    color: #000000; /* Sets the text color to white for the profile names */
+    text-align: center; /* Centers the profile name text below the image */
+    transition: transform 0.3s ease; /* Adds a smooth transition for the hover scale effect */
+    display: block; /* Makes the link behave as a block element for better click area */
+}
+
+.profile:hover {
+    transform: scale(1.05); /* Slightly enlarges the profile card on hover for interactivity */
+    text-decoration: none;
+}     
+
+.profile img {
+    width: 150px; /* Sets the width of the profile images */
+    height: 150px; /* Sets the height of the profile images, making them square */
+    border-radius: 50%; /* Makes the images circular */
+    border: 3px solid #000000; /* Adds a white border around the images */
+    transition: border-color 0.3s ease; /* Smoothly transitions the border color on hover */
+    object-fit: cover; /* Ensures the image fills the circular area without distortion */
+}
+
+.profile:hover img {
+    border-color: #35f5ff; /* Changes the border to orange on hover, matching Crunchyroll's accent color */
+}
+
+.profile:hover figcaption {
+    background-color: rgba(90, 222, 255, 0.558);
+    padding: 5px;
+    border-radius: 4px; /* Cantos arredondados */
+}
+
+.profile figcaption {
+    margin-top: 1rem; /* Adds space above the profile name text */
+    font-size: 2rem; /* Sets a slightly larger font size for the names */
+    font-weight: 500; /* Uses a normal font weight for readability */
+}
+
+/* Responsiveness - Adjusts styles for smaller screens */
+@media (max-width: 768px) {
+    .profile img {
+        width: 100px; /* Reduces image size on mobile for better fit */
+        height: 100px; /* Reduces image height on mobile */
+    }
+
+    h1 {
+        font-size: 2rem; /* Slightly reduces heading size on mobile */
+    }
+
+    .profiles {
+        gap: 1rem; /* Reduces gap between profiles on mobile */
+    }
+}
